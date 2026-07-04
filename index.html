@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#FBF3EC" />
+<title>Seize The (Birth)Day — A Countdown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Courier+Prime:wght@400;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Grain / vignette overlay for that warm filmic feel -->
+  <div class="grain"></div>
+
+  <!-- ================= GATE: the ticket ================= -->
+  <section id="gate" class="gate">
+    <div class="ticket" role="button" tabindex="0" aria-label="Tap to open your invitation">
+      <div class="ticket__seal">ZMD</div>
+      <p class="ticket__eyebrow">this ticket admits one (1) guest of honor to</p>
+      <h1 class="ticket__title">Seize The<br/>(Birth)Day</h1>
+      <p class="ticket__sub">— but first, a countdown —</p>
+      <div class="ticket__divider">
+        <span></span><span class="ticket__dot"></span><span></span>
+      </div>
+      <div class="ticket__row">
+        <div>
+          <span class="ticket__label">destination</span>
+          <span class="ticket__value">your birthday</span>
+        </div>
+        <div>
+          <span class="ticket__label">departs in</span>
+          <span class="ticket__value">4 months</span>
+        </div>
+      </div>
+      <button class="ticket__cta" id="enterBtn">Chalo Chalein →</button>
+      <p class="ticket__hint">(tap the ticket, or the button — we're not fussy)</p>
+    </div>
+  </section>
+
+  <!-- ================= MAIN STAGE ================= -->
+  <main id="stage" class="stage" aria-hidden="true">
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Play or pause music">
+      <span class="sound-toggle__reel"></span>
+      <span class="sound-toggle__label">theme song</span>
+    </button>
+
+    <div class="stage__inner">
+      <p class="eyebrow">counting down to</p>
+      <h1 class="headline"><span id="friendName">Yaar</span>'s Birthday</h1>
+      <p class="tagline">because some celebrations need advance notice, a soundtrack, and a little bit of drama.</p>
+
+      <div class="countdown" id="countdown" aria-live="polite">
+        <p class="countdown__status" id="countdownStatus">not to overhype it, but this is going to be maddd.</p>
+      </div>
+    </div>
+
+    <!-- Floating bubbles get injected here by script.js -->
+    <div class="bubble-field" id="bubbleField" aria-hidden="true"></div>
+
+    <!-- Heartfelt note -->
+    <section class="note">
+      <div class="note__card">
+        <p class="note__kicker">a letter, before the letter</p>
+        <p class="note__body">
+          hiii <span class="note__name" id="friendNameNote">Yaar</span>,<br/><br/>
+          ok this might be a little unhinged, but you're the one who treats her 
+          birthday like it's going public, so here we are.
+          <br/><br/>
+          a countdown. good music on loop. confetti that only exists because you're
+          about to be a year older and still haven't switched jobs.
+          <br/><br/>
+          (kidding. mostly.)
+          <br/><br/>
+          pop some bubbles while you wait 😉
+        </p>
+        <p class="note__sign">— <span id="fromName">Your Name</span></p>
+      </div>
+      <div class="believe-note" title="a small tribute">
+        <div class="believe-half believe-half--top">
+          <span class="believe-half__inner believe-half__inner--top">BELIEVE</span>
+        </div>
+        <div class="believe-half believe-half--bottom">
+          <span class="believe-half__inner believe-half__inner--bottom">BELIEVE</span>
+        </div>
+        <span class="believe-tape"></span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>made with 🎬 + 🧳 + many reruns of ZNMD and Ted Lasso</p>
+    </footer>
+  </main>
+
+  <audio id="bgAudio" src="assets/znmd.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
